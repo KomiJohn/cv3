@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STAT.ECO — Statistician-Economist</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar">
+        <div class="container nav-inner">
+            <div class="logo">John GAVLO<span> </span></div>
+            <ul class="nav-links">
+                <li><a href="#accueil" class="active" data-en="Home" data-fr="Accueil">Home</a></li>
+                <li><a href="#profil" data-en="Profile" data-fr="Profil">Profile</a></li>
+                <li><a href="#competences" data-en="Skills" data-fr="Compétences">Skills</a></li>
+                <li><a href="#experience" data-en="Experience" data-fr="Expérience">Experience</a></li>
+                <li><a href="#contact" data-en="Contact" data-fr="Contact">Contact</a></li>
+            </ul>
+            <!-- Language Switcher -->
+            <div class="lang-switcher">
+                <button class="lang-btn active" id="btn-en" onclick="setLang('en')">EN</button>
+                <span class="lang-sep">|</span>
+                <button class="lang-btn" id="btn-fr" onclick="setLang('fr')">FR</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== HÉRO ===== -->
+    <section id="accueil" class="hero">
+        <div class="hero-inner">
+            <p class="hero-eyebrow" data-en="Statistician-Economist &amp; Humanitarian Expert" data-fr="Statisticien-Économiste &amp; Expert Humanitaire">Statistician-Economist &amp; Humanitarian Expert</p>
+            <h1 class="hero-title" data-en="Statistician-Economist" data-fr="Statisticien-Économiste">Statistician-Economist</h1>
+            <p class="hero-subtitle" data-en="Data analysis and economic modelling for strategic decisions." data-fr="Analyse de données et modélisation économique pour des décisions stratégiques.">Data analysis and economic modelling for strategic decisions.</p>
+            <a href="#profil" class="btn-hero" data-en="Discover My Expertise" data-fr="Découvrir mes expertises">Discover My Expertise</a>
+        </div>
+    </section>
+
+    <!-- ===== SERVICES ===== -->
+    <section class="services">
+        <div class="container">
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="4" y="24" width="6" height="12" rx="1" fill="#D4AF37"/>
+                            <rect x="14" y="16" width="6" height="20" rx="1" fill="#D4AF37"/>
+                            <rect x="24" y="8" width="6" height="28" rx="1" fill="#D4AF37"/>
+                            <polyline points="7,24 17,16 27,8 34,4" stroke="#F5E6A0" stroke-width="2" fill="none" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 data-en="Statistical Analysis" data-fr="Analyse Statistique">Statistical Analysis</h3>
+                    <p data-en="Mastery of advanced statistical and econometric methods for food security analysis and macroeconomic modelling." data-fr="Maîtrise des méthodes statistiques et économétriques avancées pour l'analyse de la sécurité alimentaire et la modélisation macroéconomique.">Mastery of advanced statistical and econometric methods for food security analysis and macroeconomic modelling.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <polyline points="6,30 14,18 22,24 32,10" stroke="#D4AF37" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="32" cy="10" r="3" fill="#D4AF37"/>
+                            <line x1="6" y1="34" x2="34" y2="34" stroke="#F5E6A0" stroke-width="1.5"/>
+                            <line x1="6" y1="6" x2="6" y2="34" stroke="#F5E6A0" stroke-width="1.5"/>
+                        </svg>
+                    </div>
+                    <h3 data-en="Economic Modelling" data-fr="Modélisation Économique">Economic Modelling</h3>
+                    <p data-en="Deployment of resilience models, customisation of drought indices and production of seasonal monitoring reports." data-fr="Déploiement de modèles de résilience, personnalisation d'indices de sécheresse et production de rapports de suivi saisonnier.">Deployment of resilience models, customisation of drought indices and production of seasonal monitoring reports.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="20" cy="20" r="14" stroke="#D4AF37" stroke-width="2"/>
+                            <path d="M20 10 L20 20 L28 24" stroke="#F5E6A0" stroke-width="2" stroke-linecap="round"/>
+                            <circle cx="20" cy="20" r="2" fill="#D4AF37"/>
+                        </svg>
+                    </div>
+                    <h3 data-en="Early Warning Systems" data-fr="Systèmes d'Alerte Précoce">Early Warning Systems</h3>
+                    <p data-en="Design and management of early warning systems for the detection of food crises and market surveillance." data-fr="Conception et gestion de systèmes d'alerte précoce pour la détection des crises alimentaires et la surveillance des marchés.">Design and management of early warning systems for the detection of food crises and market surveillance.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="6" y="8" width="28" height="20" rx="2" stroke="#D4AF37" stroke-width="2"/>
+                            <line x1="13" y1="28" x2="13" y2="34" stroke="#F5E6A0" stroke-width="2"/>
+                            <line x1="27" y1="28" x2="27" y2="34" stroke="#F5E6A0" stroke-width="2"/>
+                            <line x1="10" y1="34" x2="30" y2="34" stroke="#F5E6A0" stroke-width="2"/>
+                            <line x1="14" y1="16" x2="26" y2="16" stroke="#D4AF37" stroke-width="2" stroke-linecap="round"/>
+                            <line x1="14" y1="20" x2="22" y2="20" stroke="#D4AF37" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 data-en="Capacity Building" data-fr="Renforcement des Capacités">Capacity Building</h3>
+                    <p data-en="Training and support of institutional partners and national teams for evidence-based decision-making." data-fr="Formation et accompagnement de partenaires institutionnels et d'équipes nationales pour la prise de décision basée sur les données.">Training and support of institutional partners and national teams for evidence-based decision-making.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROFIL ===== -->
+    <section id="profil" class="profil">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-en="About" data-fr="À propos">About</span>
+                <h2 data-en="Professional Profile" data-fr="Profil Professionnel">Professional Profile</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="profil-grid">
+                <div class="profil-text">
+                    <p data-en="Statistician-economist with over ten years of humanitarian experience within the <strong>World Food Programme (WFP)</strong> and <strong>African Risk Capacity (ARC)</strong>. Recognised specialist in food security analysis, early warning systems, social protection and resilience programmes."
+                       data-fr="Statisticien-économiste avec plus de dix ans d'expérience humanitaire au sein du <strong>Programme Alimentaire Mondial (PAM)</strong> et de l'<strong>African Risk Capacity (ARC)</strong>. Spécialiste reconnu en analyse de la sécurité alimentaire, systèmes d'alerte précoce, protection sociale et programmes de résilience.">
+                        Statistician-economist with over ten years of humanitarian experience within the <strong>World Food Programme (WFP)</strong> and <strong>African Risk Capacity (ARC)</strong>. Recognised specialist in food security analysis, early warning systems, social protection and resilience programmes.
+                    </p>
+                    <p data-en="Solid expertise in capacity building, public policy development and partnership building with governments, international financial institutions and regional organisations."
+                       data-fr="Solide expertise dans le renforcement des capacités, le développement de politiques publiques et la construction de partenariats avec les gouvernements, les institutions financières internationales et les organisations régionales.">
+                        Solid expertise in capacity building, public policy development and partnership building with governments, international financial institutions and regional organisations.
+                    </p>
+                    <blockquote data-en='"I combine sharp technical expertise with strategic vision to transform data into impactful decisions in service of sustainable development."'
+                                data-fr='"Je combine une expertise technique pointue avec une vision stratégique pour transformer les données en décisions impactantes au service du développement durable."'>
+                        "I combine sharp technical expertise with strategic vision to transform data into impactful decisions in service of sustainable development."
+                    </blockquote>
+                    <div class="profil-badges">
+                        <span class="badge">WFP / PAM</span>
+                        <span class="badge">ARC</span>
+                        <span class="badge" data-en="Bilingual EN/FR" data-fr="Bilingue FR/EN">Bilingual EN/FR</span>
+                        <span class="badge" data-en="10+ Years" data-fr="10+ ans">10+ Years</span>
+                    </div>
+                </div>
+                <div class="profil-stats">
+                    <div class="stat-box">
+                        <div class="stat-num">10<span>+</span></div>
+                        <div class="stat-lbl" data-en="Years of humanitarian experience" data-fr="Années d'expérience humanitaire">Years of humanitarian experience</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-num">2</div>
+                        <div class="stat-lbl" data-en="Major international organisations" data-fr="Grandes organisations internationales">Major international organisations</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-num">2</div>
+                        <div class="stat-lbl" data-en="Working languages mastered" data-fr="Langues de travail maîtrisées">Working languages mastered</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-num">∞</div>
+                        <div class="stat-lbl" data-en="Commitment to resilience" data-fr="Engagement pour la résilience">Commitment to resilience</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== COMPÉTENCES ===== -->
+    <section id="competences" class="competences">
+        <div class="container">
+            <div class="section-header light">
+                <span class="section-tag gold" data-en="Key Strengths" data-fr="Points Forts">Key Strengths</span>
+                <h2 data-en="Skills &amp; Expertise" data-fr="Compétences &amp; Expertise">Skills &amp; Expertise</h2>
+                <div class="divider gold"></div>
+            </div>
+            <div class="comp-grid">
+                <div class="comp-card">
+                    <div class="comp-num">01</div>
+                    <h3 data-en="Confirmed Leadership" data-fr="Leadership Confirmé">Confirmed Leadership</h3>
+                    <p data-en="Management of technical teams and multinational operational coordination with recognised expertise in complex, high-impact project management." data-fr="Direction d'équipes techniques et coordination opérationnelle multinationale avec une expertise reconnue dans la gestion de projets complexes à fort impact.">Management of technical teams and multinational operational coordination with recognised expertise in complex, high-impact project management.</p>
+                </div>
+                <div class="comp-card">
+                    <div class="comp-num">02</div>
+                    <h3 data-en="Technical Expertise" data-fr="Expertise Technique">Technical Expertise</h3>
+                    <p data-en="Customisation of drought indices, deployment of resilience models, production of seasonal monitoring reports and advanced analyses." data-fr="Personnalisation d'indices de sécheresse, déploiement de modèles de résilience, production de rapports de suivi saisonnier et analyses avancées.">Customisation of drought indices, deployment of resilience models, production of seasonal monitoring reports and advanced analyses.</p>
+                </div>
+                <div class="comp-card">
+                    <div class="comp-num">03</div>
+                    <h3 data-en="Analytical Capacity" data-fr="Capacité d'Analyse">Analytical Capacity</h3>
+                    <p data-en="Mastery of statistical and econometric methods, with in-depth experience in macroeconomic modelling and market monitoring." data-fr="Maîtrise des méthodes statistiques et économétriques, avec une expérience approfondie en modélisation macroéconomique et en suivi des marchés.">Mastery of statistical and econometric methods, with in-depth experience in macroeconomic modelling and market monitoring.</p>
+                </div>
+                <div class="comp-card">
+                    <div class="comp-num">04</div>
+                    <h3 data-en="Pedagogical Skills" data-fr="Compétences Pédagogiques">Pedagogical Skills</h3>
+                    <p data-en="Training and support of institutional partners and national teams to strengthen evidence-based decision-making." data-fr="Formation et accompagnement de partenaires institutionnels et d'équipes nationales pour renforcer la prise de décision basée sur des données probantes.">Training and support of institutional partners and national teams to strengthen evidence-based decision-making.</p>
+                </div>
+                <div class="comp-card">
+                    <div class="comp-num">05</div>
+                    <h3 data-en="Multilingualism" data-fr="Multilinguisme">Multilingualism</h3>
+                    <p data-en="Perfectly bilingual in French and English, facilitating international collaboration and communication with global partners." data-fr="Parfaitement bilingue en français et en anglais, facilitant la collaboration internationale et la communication avec des partenaires mondiaux.">Perfectly bilingual in French and English, facilitating international collaboration and communication with global partners.</p>
+                </div>
+                <div class="comp-card">
+                    <div class="comp-num">06</div>
+                    <h3 data-en="Strategic Vision" data-fr="Vision Stratégique">Strategic Vision</h3>
+                    <p data-en="Unique combination of sharp technical expertise with strategic vision to transform data into impactful decisions." data-fr="Combinaison unique d'expertise technique pointue avec une vision stratégique pour transformer les données en décisions impactantes.">Unique combination of sharp technical expertise with strategic vision to transform data into impactful decisions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== DOMAINES ===== -->
+    <section class="domaines">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-en="Domains" data-fr="Domaines">Domains</span>
+                <h2 data-en="Areas of Expertise" data-fr="Domaines d'Expertise">Areas of Expertise</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="domaines-grid">
+                <div class="domaine-item">
+                    <div class="domaine-icon">🌾</div>
+                    <h4 data-en="Food Security" data-fr="Sécurité Alimentaire">Food Security</h4>
+                    <ul>
+                        <li data-en="Vulnerability analysis" data-fr="Analyse des vulnérabilités">Vulnerability analysis</li>
+                        <li data-en="Customised drought indices" data-fr="Indices de sécheresse personnalisés">Customised drought indices</li>
+                        <li data-en="Demand modelling" data-fr="Modélisation de la demande">Demand modelling</li>
+                        <li data-en="Needs assessment" data-fr="Évaluation des besoins">Needs assessment</li>
+                    </ul>
+                </div>
+                <div class="domaine-item">
+                    <div class="domaine-icon">📡</div>
+                    <h4 data-en="Early Warning Systems" data-fr="Systèmes d'Alerte Précoce">Early Warning Systems</h4>
+                    <ul>
+                        <li data-en="Crisis detection" data-fr="Détection des crises">Crisis detection</li>
+                        <li data-en="Seasonal forecasts" data-fr="Prévisions saisonnières">Seasonal forecasts</li>
+                        <li data-en="Market surveillance" data-fr="Surveillance des marchés">Market surveillance</li>
+                        <li data-en="Risk indicators" data-fr="Indicateurs de risque">Risk indicators</li>
+                    </ul>
+                </div>
+                <div class="domaine-item">
+                    <div class="domaine-icon">🛡️</div>
+                    <h4 data-en="Social Protection" data-fr="Protection Sociale">Social Protection</h4>
+                    <ul>
+                        <li data-en="Resilience programmes" data-fr="Programmes de résilience">Resilience programmes</li>
+                        <li data-en="Cash transfers" data-fr="Transferts monétaires">Cash transfers</li>
+                        <li data-en="Safety nets" data-fr="Filets de sécurité">Safety nets</li>
+                        <li data-en="Beneficiary targeting" data-fr="Ciblage des bénéficiaires">Beneficiary targeting</li>
+                    </ul>
+                </div>
+                <div class="domaine-item">
+                    <div class="domaine-icon">🏛️</div>
+                    <h4 data-en="Public Policy" data-fr="Politiques Publiques">Public Policy</h4>
+                    <ul>
+                        <li data-en="Strategic development" data-fr="Développement stratégique">Strategic development</li>
+                        <li data-en="Capacity building" data-fr="Renforcement des capacités">Capacity building</li>
+                        <li data-en="Institutional partnerships" data-fr="Partenariats institutionnels">Institutional partnerships</li>
+                        <li data-en="Data governance" data-fr="Gouvernance des données">Data governance</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== EXPÉRIENCE ===== -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <div class="section-header light">
+                <span class="section-tag gold" data-en="Career" data-fr="Parcours">Career</span>
+                <h2 data-en="Professional Experience" data-fr="Expérience Professionnelle">Professional Experience</h2>
+                <div class="divider gold"></div>
+            </div>
+            <div class="timeline">
+                <div class="tl-item">
+                    <div class="tl-dot"></div>
+                    <div class="tl-content">
+                        <div class="tl-org" data-en="World Food Programme (WFP)" data-fr="Programme Alimentaire Mondial (PAM)">World Food Programme (WFP)</div>
+                        <div class="tl-role" data-en="Senior Statistician-Economist" data-fr="Statisticien-Économiste Senior">Senior Statistician-Economist</div>
+                        <p data-en="Management of technical teams specialised in food security analysis. Development and deployment of early warning systems for vulnerable countries. Coordination with governments and international financial institutions." data-fr="Direction d'équipes techniques spécialisées en analyse de sécurité alimentaire. Développement et déploiement de systèmes d'alerte précoce pour les pays vulnérables. Coordination avec les gouvernements et institutions financières internationales.">Management of technical teams specialised in food security analysis. Development and deployment of early warning systems for vulnerable countries. Coordination with governments and international financial institutions.</p>
+                        <div class="tl-tags">
+                            <span data-en="Food Security" data-fr="Sécurité Alimentaire">Food Security</span>
+                            <span data-en="Early Warning" data-fr="Alerte Précoce">Early Warning</span>
+                            <span data-en="Leadership" data-fr="Leadership">Leadership</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="tl-item">
+                    <div class="tl-dot"></div>
+                    <div class="tl-content">
+                        <div class="tl-org">African Risk Capacity (ARC)</div>
+                        <div class="tl-role" data-en="Resilience Modelling Expert" data-fr="Expert en Modélisation de Résilience">Resilience Modelling Expert</div>
+                        <p data-en="Design and deployment of climate resilience models. Customisation of drought indices adapted to African agroecological contexts. Support for governments in implementing social protection policies." data-fr="Conception et déploiement de modèles de résilience climatique. Personnalisation d'indices de sécheresse adaptés aux contextes africains. Accompagnement des gouvernements dans la mise en place de politiques de protection sociale.">Design and deployment of climate resilience models. Customisation of drought indices adapted to African agroecological contexts. Support for governments in implementing social protection policies.</p>
+                        <div class="tl-tags">
+                            <span data-en="Modelling" data-fr="Modélisation">Modelling</span>
+                            <span data-en="Resilience" data-fr="Résilience">Resilience</span>
+                            <span>Africa</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="tl-item">
+                    <div class="tl-dot"></div>
+                    <div class="tl-content">
+                        <div class="tl-org" data-en="Institutional Capacity Building" data-fr="Renforcement des Capacités Institutionnelles">Institutional Capacity Building</div>
+                        <div class="tl-role" data-en="International Consultant &amp; Trainer" data-fr="Consultant &amp; Formateur International">International Consultant &amp; Trainer</div>
+                        <p data-en="Training of institutional partners and national teams in statistical and econometric analysis methods. Development of pedagogical tools for evidence-based decision-making." data-fr="Formation de partenaires institutionnels et d'équipes nationales aux méthodes d'analyse statistique et économétrique. Développement d'outils pédagogiques pour la prise de décision basée sur les données probantes.">Training of institutional partners and national teams in statistical and econometric analysis methods. Development of pedagogical tools for evidence-based decision-making.</p>
+                        <div class="tl-tags">
+                            <span data-en="Training" data-fr="Formation">Training</span>
+                            <span data-en="Statistics" data-fr="Statistiques">Statistics</span>
+                            <span data-en="Econometrics" data-fr="Économétrie">Econometrics</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== VALEUR AJOUTÉE ===== -->
+    <section class="valeur">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-en="Differentiation" data-fr="Différenciation">Differentiation</span>
+                <h2 data-en="Added Value" data-fr="Valeur Ajoutée">Added Value</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="valeur-grid">
+                <div class="valeur-card">
+                    <div class="valeur-icon">⚡</div>
+                    <h3 data-en="Technical Expertise + Strategic Vision" data-fr="Expertise Technique + Vision Stratégique">Technical Expertise + Strategic Vision</h3>
+                    <p data-en="Rare combination of deep technical mastery with a strategic understanding of humanitarian and sustainable development challenges." data-fr="Combinaison rare d'une maîtrise technique approfondie avec une compréhension stratégique des enjeux humanitaires et du développement durable.">Rare combination of deep technical mastery with a strategic understanding of humanitarian and sustainable development challenges.</p>
+                </div>
+                <div class="valeur-card">
+                    <div class="valeur-icon">🌍</div>
+                    <h3 data-en="Proven Operational Experience" data-fr="Expérience Opérationnelle Prouvée">Proven Operational Experience</h3>
+                    <p data-en="Over a decade of field work with governments, international financial institutions and African regional organisations." data-fr="Plus d'une décennie de travail sur le terrain avec les gouvernements, les institutions financières internationales et les organisations régionales africaines.">Over a decade of field work with governments, international financial institutions and African regional organisations.</p>
+                </div>
+                <div class="valeur-card">
+                    <div class="valeur-icon">🎯</div>
+                    <h3 data-en="Results-Oriented" data-fr="Orientation Résultats">Results-Oriented</h3>
+                    <p data-en="Demonstrated ability to transform complex data into concrete, impactful policy recommendations for decision-makers." data-fr="Capacité démontrée à transformer les données complexes en recommandations politiques concrètes et impactantes pour les décideurs.">Demonstrated ability to transform complex data into concrete, impactful policy recommendations for decision-makers.</p>
+                </div>
+                <div class="valeur-card">
+                    <div class="valeur-icon">🤝</div>
+                    <h3 data-en="Multilingual Collaboration" data-fr="Collaboration Multilingue">Multilingual Collaboration</h3>
+                    <p data-en="Facilitation of international cooperation through fluent mastery of French and English in multicultural contexts." data-fr="Facilitation de la coopération internationale grâce à une maîtrise fluide du français et de l'anglais dans des contextes multiculturels.">Facilitation of international cooperation through fluent mastery of French and English in multicultural contexts.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== RÉALISATIONS ===== -->
+    <section class="realisations">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-en="Portfolio" data-fr="Portfolio">Portfolio</span>
+                <h2 data-en="Recent Achievements" data-fr="Réalisations Récentes">Recent Achievements</h2>
+                <div class="divider gold"></div>
+            </div>
+            <div class="real-grid">
+                <div class="real-card">
+                    <div class="real-img real-img-1"></div>
+                    <div class="real-body">
+                        <span class="real-cat" data-en="Food Security" data-fr="Sécurité Alimentaire">Food Security</span>
+                        <h4 data-en="Vulnerability Analysis — Sahel" data-fr="Analyse de Vulnérabilité — Sahel">Vulnerability Analysis — Sahel</h4>
+                        <p data-en="In-depth study of food security indicators in the Sahel region with policy recommendations." data-fr="Étude approfondie des indicateurs de sécurité alimentaire dans la région du Sahel avec recommandations politiques.">In-depth study of food security indicators in the Sahel region with policy recommendations.</p>
+                    </div>
+                </div>
+                <div class="real-card">
+                    <div class="real-img real-img-2"></div>
+                    <div class="real-body">
+                        <span class="real-cat" data-en="Modelling" data-fr="Modélisation">Modelling</span>
+                        <h4 data-en="Customised Drought Index" data-fr="Indice de Sécheresse Personnalisé">Customised Drought Index</h4>
+                        <p data-en="Development of a climate index adapted to African agroecological contexts for ARC." data-fr="Développement d'un indice climatique adapté aux contextes agroécologiques africains pour l'ARC.">Development of a climate index adapted to African agroecological contexts for ARC.</p>
+                    </div>
+                </div>
+                <div class="real-card">
+                    <div class="real-img real-img-3"></div>
+                    <div class="real-body">
+                        <span class="real-cat" data-en="Business Intelligence" data-fr="Intelligence d'Affaires">Business Intelligence</span>
+                        <h4 data-en="Resilience Dashboard" data-fr="Tableau de Bord de Résilience">Resilience Dashboard</h4>
+                        <p data-en="Design of a resilience indicator monitoring system for social protection programmes." data-fr="Conception d'un système de suivi des indicateurs de résilience pour les programmes de protection sociale.">Design of a resilience indicator monitoring system for social protection programmes.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-en="Testimonials" data-fr="Témoignages">Testimonials</span>
+                <h2 data-en="What They Say" data-fr="Ce qu'ils disent">What They Say</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="testi-grid">
+                <div class="testi-card">
+                    <div class="testi-quote">"</div>
+                    <p data-en='"Exceptional technical expertise combined with a remarkable ability to simplify complex analyses for non-specialist audiences. A reference professional in the field."'
+                       data-fr='"Une expertise technique exceptionnelle combinée à une capacité remarquable à vulgariser des analyses complexes pour des audiences non spécialisées. Un professionnel de référence dans le domaine."'>
+                        "Exceptional technical expertise combined with a remarkable ability to simplify complex analyses for non-specialist audiences. A reference professional in the field."
+                    </p>
+                    <div class="testi-author">
+                        <div class="testi-avatar">JD</div>
+                        <div>
+                            <strong>Jean Dupont</strong>
+                            <span data-en="Director, World Food Programme" data-fr="Directeur, Programme Alimentaire Mondial">Director, World Food Programme</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testi-card">
+                    <div class="testi-quote">"</div>
+                    <p data-en='"His mastery of econometric methods and strategic vision were decisive in the success of our climate resilience programmes in sub-Saharan Africa."'
+                       data-fr='"Sa maîtrise des méthodes économétriques et sa vision stratégique ont été déterminantes dans la réussite de nos programmes de résilience climatique en Afrique subsaharienne."'>
+                        "His mastery of econometric methods and strategic vision were decisive in the success of our climate resilience programmes in sub-Saharan Africa."
+                    </p>
+                    <div class="testi-author">
+                        <div class="testi-avatar">AM</div>
+                        <div>
+                            <strong>Amina Mbaye</strong>
+                            <span data-en="Manager, African Risk Capacity" data-fr="Responsable, African Risk Capacity">Manager, African Risk Capacity</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testi-card">
+                    <div class="testi-quote">"</div>
+                    <p data-en='"An outstanding trainer who conveys complex knowledge with pedagogy and clarity. Our teams have significantly strengthened their analytical capabilities thanks to him."'
+                       data-fr='"Un formateur hors pair qui sait transmettre des connaissances complexes avec pédagogie et clarté. Nos équipes ont considérablement renforcé leurs capacités analytiques grâce à lui."'>
+                        "An outstanding trainer who conveys complex knowledge with pedagogy and clarity. Our teams have significantly strengthened their analytical capabilities thanks to him."
+                    </p>
+                    <div class="testi-author">
+                        <div class="testi-avatar">PK</div>
+                        <div>
+                            <strong>Pierre Koné</strong>
+                            <span data-en="Minister, Ministry of Agriculture" data-fr="Ministre, Ministère de l'Agriculture">Minister, Ministry of Agriculture</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header light">
+                <span class="section-tag gold" data-en="Contact" data-fr="Contact">Contact</span>
+                <h2 data-en="Let's Connect" data-fr="Prenons Contact">Let's Connect</h2>
+                <div class="divider gold"></div>
+                <p class="contact-intro" data-en="Available for projects, collaborations or opportunities in food security, resilience and sustainable development." data-fr="Disponible pour des projets, collaborations ou opportunités dans les domaines de la sécurité alimentaire, de la résilience et du développement durable.">Available for projects, collaborations or opportunities in food security, resilience and sustainable development.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">✉</div>
+                    <h3>Email</h3>
+                    <a href=" mailto:gavlokomijohn.com">gavlokomijohn.com</a>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">in</div>
+                    <h3>LinkedIn</h3>
+                    <a href="https://www.linkedin.com/in/komi-john-gavlo-96204864/?locale=fr_FR" target="_blank" data-en="LinkedIn Profile" data-fr="Profil LinkedIn">LinkedIn Profile</a>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">☎</div>
+                    <h3 data-en="Phone" data-fr="Téléphone">Phone</h3>
+                    <a href="tel:+225 05 84 16 22 03">+225 05 84 16 22 03</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <div class="logo">STAT<span>.ECO</span></div>
+                <p data-en="Statistician-Economist | Food Security &amp; Resilience" data-fr="Statisticien-Économiste | Sécurité Alimentaire &amp; Résilience">Statistician-Economist | Food Security &amp; Resilience</p>
+            </div>
+            <div class="footer-links">
+                <a href="#accueil" data-en="Home" data-fr="Accueil">Home</a>
+                <a href="#profil" data-en="Profile" data-fr="Profil">Profile</a>
+                <a href="#competences" data-en="Skills" data-fr="Compétences">Skills</a>
+                <a href="#experience" data-en="Experience" data-fr="Expérience">Experience</a>
+                <a href="#contact" data-en="Contact" data-fr="Contact">Contact</a>
+            </div>
+            <div class="footer-copy">
+                <p data-en="Social media" data-fr="Réseaux sociaux">Social media</p>
+                <div class="social-links">
+                    <a href="#">Li</a>
+                    <a href="#">Tw</a>
+                    <a href="#">Gh</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-en="Copyright © STAT.ECO. All rights reserved." data-fr="Copyright © STAT.ECO. Tous droits réservés.">Copyright © STAT.ECO. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- ===== LANGUAGE SCRIPT ===== -->
+    <script>
+        function setLang(lang) {
+            // Update html attribute
+            document.documentElement.setAttribute('lang', lang);
+            document.documentElement.setAttribute('data-lang', lang);
+
+            // Update all translatable elements
+            const elements = document.querySelectorAll('[data-en][data-fr]');
+            elements.forEach(el => {
+                const text = el.getAttribute('data-' + lang);
+                if (text !== null) {
+                    // Use innerHTML for elements that may contain HTML tags
+                    if (el.tagName === 'P' || el.tagName === 'BLOCKQUOTE') {
+                        el.innerHTML = text;
+                    } else {
+                        el.textContent = text;
+                    }
+                }
+            });
+
+            // Update page title
+            if (lang === 'en') {
+                document.title = 'STAT.ECO — Statistician-Economist';
+            } else {
+                document.title = 'STAT.ECO — Statisticien-Économiste';
+            }
+
+            // Update active button
+            document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+            document.getElementById('btn-fr').classList.toggle('active', lang === 'fr');
+
+            // Save preference
+            localStorage.setItem('lang', lang);
+        }
+
+        // On page load: apply saved preference or default to EN
+        (function() {
+            const saved = localStorage.getItem('lang') || 'en';
+            if (saved !== 'en') {
+                setLang(saved);
+            }
+        })();
+    </script>
+
+</body>
+</html>
